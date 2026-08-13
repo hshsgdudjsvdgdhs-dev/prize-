@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎁 جائزة خاصة</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #111, #2b1600);
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+
+    .box {
+        width: 90%;
+        max-width: 430px;
+        padding: 30px 20px;
+        border-radius: 25px;
+        background: rgba(255,255,255,.08);
+        box-shadow: 0 0 30px rgba(255,180,0,.3);
+    }
+
+    h1 {
+        font-size: 32px;
+        color: #ffd43b;
+    }
+
+    p {
+        font-size: 19px;
+    }
+
+    button {
+        border: 0;
+        padding: 16px 30px;
+        border-radius: 50px;
+        background: #ffd43b;
+        color: #111;
+        font-size: 20px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+
+    button:active {
+        transform: scale(.95);
+    }
+
+    #result {
+        display: none;
+        margin-top: 25px;
+    }
+
+    #result img {
+        width: 100%;
+        border-radius: 18px;
+        animation: appear .8s ease;
+    }
+
+    @keyframes appear {
+        from {
+            opacity: 0;
+            transform: scale(.4) rotate(-8deg);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1) rotate(0);
+        }
+    }
+
+    .surprise {
+        font-size: 28px;
+        color: #ffdf4d;
+        margin-bottom: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <div id="start">
+        <h1>🎁 مبروك!</h1>
+        <p>تم اختيارك للحصول على جائزة خاصة.</p>
+        <p>اضغط بالأسفل لاستلام جائزتك 👇</p>
+
+        <button onclick="showPrize()">
+            🎁 استلام الجائزة
+        </button>
+    </div>
+
+    <div id="result">
+        <div class="surprise">😂 مفاجأة!</div>
+
+        <!-- الصورة -->
+        <img src="prize.jpg" alt="الجائزة">
+
+        <p>هذه هي جائزتك الخاصة 😆</p>
+    </div>
+</div>
+
+<script>
+function showPrize() {
+    document.getElementById("start").style.display = "none";
+    document.getElementById("result").style.display = "block";
+}
+</script>
+
+</body>
+  </html>
